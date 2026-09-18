@@ -2,21 +2,18 @@
 
 ---
 
-## YYYY-MM-DD
+## 2026-09-17
 
 ### Topics
-- Topic 1
-- Topic 2
+- Presenting initial proposal
 
 ### Key Takeaways
-- Important point
-- Important point
+- Choose a question/research goal to begin with, then use data analysis techniques with this goal in mind.
 
 ### Decisions
-- Decision made
-- Decision made
+- Megan makes taskplanner
+- Priscilla creates additional proposals to consider
 
 ### Action Items
-- [ ] Task (Issue #XX)
-- [ ] Task (Issue #YY)
+- [ ] Task planner (Issue #5 & #7)
 ---
