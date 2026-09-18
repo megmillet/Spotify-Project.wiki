@@ -2,7 +2,7 @@
 
 ## Quick Links
 
-- Project Story
+- [text](url)
 - Key Decisions
 - Analysis & Findings
 - Meeting Summaries
