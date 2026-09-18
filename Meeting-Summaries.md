@@ -5,7 +5,7 @@
 ## 2026-09-17
 
 ### Topics
-- Presenting initial proposal
+- Presenting Gbenga's initial proposal to class
 
 ### Key Takeaways
 - Choose a question/research goal to begin with, then use data analysis techniques with this goal in mind.
