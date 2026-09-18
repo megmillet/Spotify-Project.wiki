@@ -16,4 +16,5 @@
 
 ### Action Items
 - [ ] Task planner (Issue #5 & #7)
+- [ ] Data cleaning (Issue #8)
 ---
