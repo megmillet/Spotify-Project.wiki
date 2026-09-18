@@ -8,7 +8,6 @@ Welcome to the team's central knowledge base. This wiki captures the reasoning, 
 - [[Key Decisions]]
 - [[Analysis & Findings]]
 - [[Meeting Summaries]]
-- [[Open Questions]]
 
 ## Project Goal
 
