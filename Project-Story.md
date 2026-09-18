@@ -18,9 +18,6 @@ Decision:
 Reason:
 ...
 
-Evidence:
-...
-
 Related Discussion:
 ...
 
