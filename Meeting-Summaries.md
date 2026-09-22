@@ -4,7 +4,7 @@
 ## 2026-09-17
 
 ### Topics
-- Presenting Priscill's proposals to class
+- Presenting Priscilla's proposals to class
 
 ### Key Takeaways
 - Look at other literature/known methods for recommendation systems
