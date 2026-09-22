@@ -1,6 +1,21 @@
 # Meeting Summaries
 
 ---
+## 2026-09-17
+
+### Topics
+- Presenting Priscill's proposals to class
+
+### Key Takeaways
+- Look at other literature/known methods for recommendation systems
+- Need to properly define the distance for each feature in the network model
+
+### Decisions
+- 
+
+### Action Items
+- [ ] Drop unnecessary features from master csv file
+- [ ] Finalize project plan
 
 ## 2026-09-17
 
