@@ -16,7 +16,7 @@
 ### Action Items
 - [ ] Drop unnecessary features from master csv file (Issue #10)
 - [ ] Finalize project plan
-- [ ] Review literature in this subject (Issue #11)
+- [ ] Review literature in this subject (Issue #12)
 
 ## 2026-09-17
 
