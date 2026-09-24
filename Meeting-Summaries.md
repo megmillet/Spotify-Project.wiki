@@ -14,9 +14,9 @@
 - Megan finds literature that can be helpful
 
 ### Action Items
-- [ ] Drop unnecessary features from master csv file (Issue #)
+- [ ] Drop unnecessary features from master csv file (Issue #10)
 - [ ] Finalize project plan
-- [ ] Review literature in this subject
+- [ ] Review literature in this subject (Issue #11)
 
 ## 2026-09-17
 
