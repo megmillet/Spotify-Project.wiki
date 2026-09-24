@@ -11,11 +11,12 @@
 - Need to properly define the distance for each feature in the network model
 
 ### Decisions
-- 
+- Megan finds literature that can be helpful
 
 ### Action Items
-- [ ] Drop unnecessary features from master csv file
+- [ ] Drop unnecessary features from master csv file (Issue #)
 - [ ] Finalize project plan
+- [ ] Review literature in this subject
 
 ## 2026-09-17
 
