@@ -5,7 +5,6 @@ Welcome to the team's central knowledge base. This wiki captures the reasoning, 
 ## Quick Links
 
 - [[Project Story]]
-- [[Key Decisions]]
 - [[Analysis & Findings]]
 - [[Meeting Summaries]]
 
